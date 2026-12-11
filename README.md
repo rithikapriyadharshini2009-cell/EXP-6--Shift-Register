@@ -1,5 +1,7 @@
 # EXP-6--Shift-Register
 # Design and Verification of a 4-bit Serial-In Parallel-Out (SIPO) Shift Register
+## NAME: RITHIKA PRIYADHARSHINI
+## DATE: 31:10:2026
 ## Aim
 
 To design and verify a 4-bit Serial-In Parallel-Out (SIPO) Shift Register using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
@@ -82,6 +84,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1600" height="825" alt="WhatsApp Image 2026-12-10 at 8 22 33 PM (1)" src="https://github.com/user-attachments/assets/97b3f2db-e76c-4f7f-8c8e-88d7186ba968" />
 
 
 
